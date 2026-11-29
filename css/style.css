@@ -1312,8 +1312,8 @@ body.page-exiting {
 }
 
 .marquee-item {
-    width: 480px;
-    height: 340px;
+    width: 300px;
+    height: 210px;
     flex-shrink: 0;
     overflow: hidden;
     background: #E0DFD8;
@@ -1338,6 +1338,13 @@ body.page-exiting {
     }
     100% {
         transform: translateX(-50%);
+    }
+}
+
+@media (max-width: 1024px) {
+    .marquee-item {
+        width: 240px;
+        height: 170px;
     }
 }
 
