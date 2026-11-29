@@ -166,24 +166,24 @@ document.addEventListener("DOMContentLoaded", () => {
             const location = document.getElementById("projectLocation").value.trim();
             const message = document.getElementById("projectMessage").value.trim();
 
-            // Replace with your friend's real 10-digit Indian WhatsApp number (with 91 prefix, no +)
-            const studioWhatsApp = "919876543210";
+            const studioWhatsApp = "919431163080";
 
-            const text =
-                `Hello UD Architects & Interiors,%0A%0A` +
-                `*New Project Inquiry*%0A` +
-                `*Name:* ${encodeURIComponent(name)}%0A` +
-                `*Phone:* ${encodeURIComponent(phone)}%0A` +
-                `*Service:* ${encodeURIComponent(service)}%0A` +
-                `*Location:* ${encodeURIComponent(location || "Not specified")}%0A` +
-                `*Brief:* ${encodeURIComponent(message)}`;
+            const rawMessage =
+                `Hello UD Architects & Interiors,\n\n` +
+                `*New Project Inquiry*\n` +
+                `*Name:* ${name}\n` +
+                `*Phone:* ${phone}\n` +
+                `*Service:* ${service}\n` +
+                `*Location:* ${location || "Not specified"}\n` +
+                `*Brief:* ${message}`;
 
             const status = document.getElementById("formStatus");
             if (status) {
                 status.textContent = "Opening WhatsApp with your project brief...";
             }
 
-            window.open(`https://wa.me/${studioWhatsApp}?text=${text}`, "_blank");
+            const whatsappUrl = `https://wa.me/${studioWhatsApp}?text=${encodeURIComponent(rawMessage)}`;
+            window.open(whatsappUrl, "_blank", "noopener");
         });
     }
 });

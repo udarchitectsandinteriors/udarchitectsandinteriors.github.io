@@ -1354,3 +1354,23 @@ body.page-exiting {
         height: 140px;
     }
 }
+
+/* footer icon add kret hio - email */
+.footer-email {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--muted);
+    text-transform: lowercase;
+    letter-spacing: 0.5px;
+    font-size: 11px;
+    transition: color 0.25s ease;
+}
+
+.footer-email:hover {
+    color: var(--foreground);
+}
+
+.footer-email svg {
+    flex-shrink: 0;
+}
