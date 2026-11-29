@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | UD Architects & Interiors</title>
+    <meta name="description" content="Get in touch with UD Architects & Interiors via phone, email, or WhatsApp.">
+    <meta name="theme-color" content="#F7F6F2">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header" id="header">
+        <a href="index.html" class="logo">
+            <span class="logo-mark">UD</span>
+            <span class="logo-name">
+                ARCHITECTS
+                <small>& INTERIORS</small>
+            </span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="navigation" id="navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="architecture.html">Architecture</a>
+            <a href="interiors.html">Interiors</a>
+            <a href="contact.html" class="nav-contact active">Let's Talk ↗</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <p class="eyebrow reveal">04 — GET IN TOUCH</p>
+            <h1 class="reveal">Let's begin a<br><em>conversation.</em></h1>
+            <p class="lead reveal">
+                Whether you are planning a new residence, renovating an apartment, or exploring a commercial space, reach out to schedule a consultation.
+            </p>
+        </section>
+
+        <section class="section-padding">
+            <div class="contact-grid scroll-reveal">
+                <div class="contact-details">
+                    <span class="section-label">STUDIO DETAILS</span>
+                    <h2>Direct <em>Contact</em></h2>
+                    <p>
+                        Prefer a quick chat? Message us directly on WhatsApp with your floor plan, site location, or reference ideas.
+                    </p>
+
+                    <div class="info-block">
+                        <span>PHONE & WHATSAPP</span>
+                        <a href="tel:+919431163080">+91 98765 43210</a>
+                    </div>
+
+                    <div class="info-block">
+                        <span>EMAIL INQUIRIES</span>
+                        <a href="mailto:udarchitectsandinteriors@gmail.com">udarchitectsandinteriors@gmail.com</a>
+                    </div>
+
+                    <div class="info-block">
+                        <span>STUDIO LOCATION</span>
+                        <p>Ranchi, Jharkhand, India (Available for projects pan-India)</p>
+                    </div>
+
+                    <div class="info-block">
+                        <span>CONSULTATION HOURS</span>
+                        <p>Mon – Sat · 10:00 AM – 7:00 PM IST</p>
+                    </div>
+
+                    <a href="https://wa.me/919431163080?text=Hello%20UD%20Architects%20%26%20Interiors,%20I%20would%20like%20to%20schedule%20a%20consultation."
+                       class="whatsapp-btn"
+                       target="_blank"
+                       rel="noopener">
+                        CHAT ON WHATSAPP ↗
+                    </a>
+                </div>
+
+                <form class="contact-form" id="inquiryForm">
+                    <div class="form-group">
+                        <label for="clientName">Your Full Name *</label>
+                        <input type="text" id="clientName" placeholder="e.g. Rohan Deshmukh" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="clientPhone">Phone / WhatsApp Number *</label>
+                        <input type="tel" id="clientPhone" placeholder="e.g. +91 98XXX XXXXX" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="projectType">Service Required</label>
+                        <select id="projectType">
+                            <option value="Architecture & Planning">Architecture & Planning</option>
+                            <option value="Turnkey Interior Design">Turnkey Interior Design</option>
+                            <option value="Space Planning & 3D Visualization">Space Planning & 3D Visualization</option>
+                            <option value="Design Consultation">Design Consultation</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="projectLocation">Site / City Location</label>
+                        <input type="text" id="projectLocation" placeholder="e.g. Baner, Pune">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="projectMessage">Project Details *</label>
+                        <textarea id="projectMessage" rows="4" placeholder="Tell us about your plot size, flat configuration (2BHK/3BHK/Villa), or timeline..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">SEND VIA WHATSAPP ↗</button>
+                    <p class="form-status" id="formStatus"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a href="index.html" class="footer-logo">UD.</a>
+        <p>Thoughtful spaces. Timeless design.</p>
+        <div class="footer-bottom">
+            <span>© 2026 UD Architects & Interiors</span>
+            <span>DESIGNED WITH INTENTION.</span>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
